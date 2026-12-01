@@ -12,6 +12,10 @@ The Bengaluru edition includes an OpenStreetMap data-building pipeline targeting
 
 > **Current status:** The data-driven dashboard and local data builder are implemented. The supplied dataset is an empty placeholder and requires a successful local build. Live OSM acquisition has not been verified end to end. Leaflet mapping, budgeted multi-road optimization and sourced waterlogging scenarios remain planned.
 
+## Landing page of RescueMesh:
+
+[Click to visit the Landing Page of RescueMesh](https://rescuemesh-shubham.lovable.app)
+
 ---
 
 <img width="1312" height="1199" alt="image" src="https://github.com/user-attachments/assets/20d653f1-734a-4147-aad0-9b9f414de644" />
