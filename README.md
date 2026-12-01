@@ -1,4 +1,4 @@
-# RescueMesh **Developed by Shubham Parmar**
+# RescueMesh **Developed by Shubham Parmar** for TuteDude Buildathon
 
 ### Flood Road-Closure and Hospital-Accessibility Simulator
 
