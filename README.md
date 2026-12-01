@@ -18,6 +18,8 @@ The Bengaluru edition includes an OpenStreetMap data-building pipeline targeting
 
 ---
 
+## Logo:
+
 <img width="1312" height="1199" alt="image" src="https://github.com/user-attachments/assets/20d653f1-734a-4147-aad0-9b9f414de644" />
 
 ## Stage 1:
